@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    direction: rtl;
+  }
+  
+  body {
+    margin: 0;
+    background-color: #0F172A; 
+    color: white;
+  }
+  
+ 
+  header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #1E293B; 
+  }
+  
+  header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+  }
+  
+  header p {
+    font-size: 1.2em;
+    color: #38BDF8; 
+  }
+  
+  
+  .form-section {
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: #1E293B;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+  }
+  
+  label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0F172A;
+    color: white;
+  }
+  
+  input:focus, select:focus, textarea:focus {
+    outline: 2px solid #38BDF8;
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #38BDF8;
+    color: #0F172A;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  button:hover {
+    background-color: #0ea5e9;
+  }
+
+  /* العداد */
+  .countdown-section {
+    text-align: center;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #1E293B;
+    border-radius: 10px;
+    width: 80%;
+    color: #38BDF8;
+  }
+  
+  .countdown-box span {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin: 0 5px;
+  }
+
+  /*   الشكر*/
+    body {
+      background-color: #0f1f3d;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+
+    }
+    .message {
+      background-color: #1c2e4a;
+      display: inline-block;
+      padding: 30px 50px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      position: relative;
+      top: 90px;
+    }
+    a {
+      display: block;
+      margin-top: 20px;
+      color: #4fa3f7;
+      text-decoration: none;
+    }
+    /* الادمن */
+    body {
+      background-color: #0f1d2f;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      padding: 20px;
+  }
+
+  h1 {
+      text-align: center;
+      color: #00bcd4;
+  }
+
+  table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+      background-color: #1c2c3c;
+  }
+
+  th, td {
+      padding: 12px;
+      border: 1px solid #2c3e50;
+      text-align: center;
+  }
+
+  th {
+      background-color: #005f73;
+      color: #fff;
+  }
+
+  tr:hover {
+      background-color: #264653;
+  }
+
+  #searchInput {
+      width: 50%;
+      padding: 10px;
+      margin: 10px auto;
+      display: block;
+      border-radius: 5px;
+      border: none;
+  }
+
+  .back-btn {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 10px 20px;
+      background-color: #00bcd4;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+  }
+
+  .back-btn:hover {
+      background-color: #0288a7;
+  }
+  
+  

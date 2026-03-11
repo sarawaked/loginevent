@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورشة الذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="assats/style.css">
+  <script src="assats/script.js" defer>
+    
+  </script>
+</head>
+<body>
+
+  <header>
+    <h1>ورشة الذكاء الاصطناعي</h1>
+    <p>سجّل حضورك وكن جزءًا من المستقبل!</p>
+    <p>مع نخبة من المهندسين المميزين :  </p>
+    <p>Sara waked </p>
+  </header>
+
+  <section class="form-section">
+    <form >
+      <label for="name">الاسم الكامل:</label>
+      <input type="text" id="name" name="name" >
+      
+
+      <label for="email">البريد الإلكتروني:</label>
+      <input type="email" id="email" name="email"  >
+    
+
+      <label for="phone">رقم الهاتف:</label>
+      <input type="tel" id="phone" name="phone" required      >
+
+
+      <label for="event">اختر الفعالية:</label>
+      <select id="event" name="event" required>
+        <option value="">-- اختر --</option>
+        <option value="مقدمة في الذكاء الاصطناعي">مقدمة في الذكاء الاصطناعي</option>
+        <option value="تطبيقات الذكاء الاصطناعي">تطبيقات الذكاء الاصطناعي</option>
+        <option value="أخلاقيات الذكاء الاصطناعي">أخلاقيات الذكاء الاصطناعي</option>
+      </select>
+
+      <label for="message">ملاحظات إضافية:</label>
+      <textarea id="message" name="message" rows="4" ></textarea>
+
+      <button type="submit">سجّل الآن</button>
+    </form>
+  </section>
+
+  <section class="countdown-section">
+    <h2>تبقّى على الورشة:</h2>
+    <div id="countdown" class="countdown-box">
+      <span id="days">365</span> يوم
+      <span id="hours">00</span> ساعة
+      <span id="minutes">00</span> دقيقة
+      <span id="seconds">1</span> ثانية
+    </div>
+  </section>
+
+</body>
+</html>
